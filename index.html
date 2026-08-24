@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Quiz System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            Online Quiz
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- Main Section -->
+    <main class="home-container">
+
+        <div class="welcome-card">
+
+            <h1>Welcome to Online Quiz System</h1>
+
+            <p>
+                Test your knowledge, improve your skills,
+                and see how well you perform.
+            </p>
+
+            <!-- Student Name -->
+            <div class="form-group">
+
+                <label for="studentName">
+                    Enter Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                >
+
+                <small id="nameError"></small>
+
+            </div>
+
+
+            <!-- Quiz Subject -->
+<div class="form-group">
+
+    <label for="subject">
+        Select Quiz Subject
+    </label>
+
+    <select id="subject">
+
+        <option value="">
+            -- Select Subject --
+        </option>
+
+        <option value="DSA">
+            DSA
+        </option>
+
+        <option value="ADB">
+            ADB
+        </option>
+
+        <option value="COA">
+            COA
+        </option>
+
+        
+
+    </select>
+
+</div>
+
+<!-- Start Button -->
+<button
+    id="startButton"
+    class="start-btn"
+>
+    Start Quiz
+</button>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Online Quiz System
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
