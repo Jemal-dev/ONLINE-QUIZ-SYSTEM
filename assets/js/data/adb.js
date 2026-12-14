@@ -1,4 +1,4 @@
-// ===============================
+﻿// ===============================
 // ADB QUIZ QUESTIONS
 // ===============================
 
@@ -115,3 +115,5 @@ const adbQuestions = [
     }
 
 ];
+window.quizData = window.quizData || {};
+window.quizData.ADB = adbQuestions;

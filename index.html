@@ -1,113 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Online Quiz System</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8faff">
+  <meta name="description" content="Build confidence with focused quizzes in data structures, databases, and computer architecture.">
+  <title>Quiz Studio — Knowledge, in practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/app.js" defer></script>
 </head>
-
-<body>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="logo">
-            Online Quiz
-        </div>
-
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-        </div>
+<body class="landing-page" data-page="home">
+  <header class="site-header landing-header">
+    <a class="brand" href="index.html" aria-label="Quiz Studio home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="m3 10.2 13-6.1 13 6.1-13 6.1-13-6.1Z" fill="currentColor"/><path d="m7.5 13.3 8.5 4 8.5-4v8.1L16 26l-8.5-4.6v-8.1Z" fill="currentColor"/><path d="M28.5 11v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="28.5" cy="20.5" r="1.5" fill="currentColor"/></svg>
+      </span>
+      <span>Quiz<span class="brand-light">Studio</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a class="nav-active" href="index.html" aria-current="page">Home</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#stats">At a glance</a>
+      <a class="header-cta" href="#startForm">Start learning <span aria-hidden="true">↗</span></a>
     </nav>
+  </header>
 
+  <main class="landing-layout">
+    <section class="intro-panel" aria-labelledby="heroTitle">
+      <p class="eyebrow hero-badge"><span class="eyebrow-dot"></span> LEARN · PRACTICE · SUCCEED</p>
+      <h1 id="heroTitle">Knowledge,<br>in <span>practice.</span></h1>
+      <p class="intro-copy">Build your confidence with focused quizzes, strengthen what you know, and make every study session count.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#startForm"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.2 2.8c-.7-.4-1.5.1-1.5.9v8.6c0 .8.8 1.3 1.5.9l7.1-4.3a1 1 0 0 0 0-1.8L4.2 2.8Z"/></svg> Start learning</a>
+        <a class="button button-outline" href="#subjects"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 13.5h12M3.5 11V8.5h2V11h-2Zm3.5 0V5h2v6h-2Zm3.5 0V2.5h2V11h-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg> Explore subjects</a>
+      </div>
+      <div class="hero-stats" id="stats" aria-label="Quiz Studio at a glance">
+        <div class="stat-item"><span class="stat-icon stat-icon-blue"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5c3.1-.8 5.8-.3 8 1.5v13c-2.2-1.8-4.9-2.3-8-1.5v-13Zm16 0c-3.1-.8-5.8-.3-8 1.5v13c2.2-1.8 4.9-2.3 8-1.5v-13Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span><strong>3</strong><span>Subjects</span></div>
+        <div class="stat-item"><span class="stat-icon stat-icon-violet"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 19v-1.2A4.8 4.8 0 0 1 8.3 13h1.4a4.8 4.8 0 0 1 4.8 4.8V19h-11ZM16 5.5a3 3 0 0 1 0 5.8M17 13h.7a3.8 3.8 0 0 1 3.8 3.8V19h-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>30</strong><span>Questions</span></div>
+        <div class="stat-item"><span class="stat-icon stat-icon-amber"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><strong>15 min</strong><span>Per session</span></div>
+      </div>
+    </section>
 
-    <!-- Main Section -->
-    <main class="home-container">
+    <div class="hero-art" role="img" aria-label="A student learning with a laptop, books, and study notes">
+      <svg class="learning-illustration" viewBox="0 0 560 590" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="artGlow" x1="94" y1="89" x2="454" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#DBEAFE"/><stop offset="1" stop-color="#B8CBFF"/></linearGradient>
+          <linearGradient id="hoodie" x1="220" y1="270" x2="387" y2="502" gradientUnits="userSpaceOnUse"><stop stop-color="#438BFF"/><stop offset="1" stop-color="#1253D9"/></linearGradient>
+          <linearGradient id="screen" x1="181" y1="372" x2="389" y2="485" gradientUnits="userSpaceOnUse"><stop stop-color="#34456F"/><stop offset="1" stop-color="#18284D"/></linearGradient>
+          <linearGradient id="book" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4E83F8"/><stop offset="1" stop-color="#2455C5"/></linearGradient>
+          <radialGradient id="bulb" cx="0" cy="0" r="1" gradientTransform="matrix(0 51 -40 0 0 0)" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF8C5"/><stop offset="1" stop-color="#FFD340"/></radialGradient>
+          <filter id="softShadow" x="57" y="42" width="455" height="516" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="14"/></filter>
+        </defs>
+        <ellipse cx="285" cy="486" rx="221" ry="54" fill="#7FA5F9" opacity=".17" filter="url(#softShadow)"/>
+        <path d="M80 340c-2-113 56-231 167-258 110-27 210 33 238 130 28 98-10 233-102 281-101 52-301 13-303-153Z" fill="url(#artGlow)" opacity=".75"/>
+        <circle cx="461" cy="190" r="45" fill="#8BB0FF" opacity=".26"/><circle cx="97" cy="257" r="28" fill="#fff" opacity=".53"/>
+        <!-- floating study checklist -->
+        <g transform="rotate(-12 121 239)"><rect x="63" y="187" width="125" height="151" rx="19" fill="#fff" opacity=".8"/><rect x="78" y="206" width="94" height="9" rx="4.5" fill="#DCE7FF"/><rect x="79" y="232" width="20" height="20" rx="6" fill="#2563EB"/><path d="m84 242 4 4 7-9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="107" y="237" width="51" height="7" rx="3.5" fill="#4285F4"/><rect x="79" y="266" width="20" height="20" rx="6" fill="#2563EB"/><path d="m84 276 4 4 7-9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="107" y="271" width="43" height="7" rx="3.5" fill="#4285F4"/><rect x="79" y="300" width="20" height="20" rx="6" fill="#2563EB"/><path d="m84 310 4 4 7-9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="107" y="305" width="54" height="7" rx="3.5" fill="#4285F4"/></g>
+        <!-- idea bulb -->
+        <g transform="translate(263 54)"><path d="M28 4v11m-27 7 8 7m-13 22h11m42-28-8 7m13 21H43" stroke="#F7BF26" stroke-width="3" stroke-linecap="round"/><circle cx="28" cy="50" r="24" fill="url(#bulb)"/><path d="M18 52c0-6 4-10 10-10s10 4 10 10c0 4-2 6-5 9l-1 6h-8l-1-6c-3-3-5-5-5-9Z" fill="#FFF6B7" stroke="#F4B91F" stroke-width="1.5"/><path d="M23 70h10m-9 4h8" stroke="#42547D" stroke-width="3" stroke-linecap="round"/><path d="M28 47v12m-5-8 5 3 5-3" stroke="#F0AD14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <!-- graduation cap -->
+        <g transform="translate(421 95) rotate(9)"><path d="m0 24 54-22 57 22-56 24L0 24Z" fill="#203967"/><path d="m17 34 38 17 39-17v24c-25 19-52 20-77 0V34Z" fill="#314F88"/><path d="M108 25v41" stroke="#123B8A" stroke-width="4" stroke-linecap="round"/><circle cx="108" cy="69" r="4" fill="#F8C740"/></g>
+        <!-- potted plant -->
+        <g transform="translate(31 364)"><path d="M33 102c-4-32-4-66 1-93m0 44C15 39 6 21 8 5c22 11 31 25 29 48Zm1 20c23-19 34-36 33-54-23 11-33 28-33 54Zm-2-43C20 27 15 14 17 0c18 10 26 23 26 39Z" fill="#4FB697"/><path d="M12 102h61l-7 51H20l-8-51Z" fill="#F8FBFF"/><path d="M12 102h61" stroke="#C9D7F0" stroke-width="3"/><path d="M24 118h36" stroke="#E1E8F5" stroke-width="2"/></g>
+        <!-- books -->
+        <g><path d="M345 455h148v29H345z" fill="#F9FBFF"/><path d="M345 455h148v8H345z" fill="#BBCDF8"/><path d="M363 484h145v30H363z" fill="url(#book)"/><path d="M363 484h145v7H363z" fill="#8FB0FF"/><path d="M333 514h174v30H333z" fill="#F7F9FE"/><path d="M333 514h174v8H333z" fill="#D3DDF4"/><path d="M348 529h145" stroke="#AAB9D6" stroke-width="2"/></g>
+        <!-- seated learner -->
+        <path d="M223 347c-9 26-17 72-5 110 12 40 66 61 121 50l53-76-26-100-143 16Z" fill="#1A3263"/>
+        <path d="M237 421c-36 36-62 80-94 103-19 14-53 17-79 11-14-3-20-13-13-23 9-12 37-14 50-22 24-16 54-69 79-105l57 36Z" fill="#213B73"/>
+        <path d="M135 514c-20 3-39-2-57-1-12 1-20 8-16 16 5 10 34 12 60 9 17-1 36-6 44-16 6-8-8-13-31-8Z" fill="#F5F8FF"/>
+        <path d="M358 423c23 23 41 56 65 79 17 16 42 23 60 15 11-5 9-15-3-21-19-9-30-24-43-44l-36-66-43 37Z" fill="#182E5A"/>
+        <path d="M468 512c18 4 37 1 52 5 12 3 17 11 11 18-8 8-35 6-59 0-15-4-31-11-36-21-4-8 11-10 32-2Z" fill="#F5F8FF"/>
+        <!-- hoodie body -->
+        <path d="M252 251c-31 5-49 25-59 57l-26 97c28 29 139 46 211 12l-19-103c-7-36-24-56-53-63l-54 0Z" fill="url(#hoodie)"/>
+        <path d="M261 249c-2 31 20 50 42 51 24 0 42-23 40-53l-82 2Z" fill="#183E91"/>
+        <path d="M269 284c8 18 22 31 37 31 17 0 29-13 38-33" stroke="#9FC4FF" stroke-width="3" stroke-linecap="round"/>
+        <path d="m285 300-5 86m47-85 7 83" stroke="#DAE9FF" stroke-width="3" stroke-linecap="round"/><path d="m280 379-8 10m63-9 8 9" stroke="#DAE9FF" stroke-width="3" stroke-linecap="round"/>
+        <!-- neck and face -->
+        <path d="M271 219h72v52c-8 15-21 24-37 24-15 0-28-10-35-25v-51Z" fill="#C87957"/>
+        <ellipse cx="307" cy="191" rx="61" ry="70" fill="#D9936F"/><path d="M250 190c-9-38 5-72 39-82 33-11 69 3 81 34 6 16 3 34-2 46-6-14-13-25-23-32-15 11-39 14-61 7-6 14-18 25-34 31Z" fill="#342A32"/><path d="M257 151c10-29 34-47 61-46 24 1 43 12 51 29-16-10-30-9-44-2-17 9-36 11-68 19Z" fill="#49343A"/><path d="M277 195c6-5 14-5 20 0m22 0c6-5 14-5 20 0" stroke="#493238" stroke-width="3" stroke-linecap="round"/><ellipse cx="288" cy="204" rx="3.5" ry="5" fill="#18233F"/><ellipse cx="330" cy="204" rx="3.5" ry="5" fill="#18233F"/><path d="M302 224c7 7 16 7 23-1" stroke="#994A48" stroke-width="3" stroke-linecap="round"/><path d="M301 224c7 4 14 4 21-1" stroke="#FFF0E8" stroke-width="2" stroke-linecap="round"/>
+        <!-- arms and hands -->
+        <path d="M207 315c-18 8-27 30-31 52l-15 45c-4 14 5 27 18 26 10-1 16-10 19-20l23-63-14-40Z" fill="#2873EF"/><path d="M369 318c21 8 32 28 38 48l18 40c6 14-1 28-14 30-11 2-19-6-23-16l-29-59 10-43Z" fill="#2368E9"/><path d="M165 404c-8 5-14 13-13 21 1 8 9 11 16 6l16-12c6-5 8-12 4-17-5-7-15-4-23 2Zm258 4c8 5 12 14 10 22-2 7-10 9-17 4l-14-14c-5-6-6-13-1-17 6-6 15-2 22 5Z" fill="#D9936F"/>
+        <!-- laptop foreground -->
+        <path d="m176 361 194-8c12 0 20 8 21 18l12 111-208 8-19-129Z" fill="url(#screen)"/><path d="m195 373 169-7 11 97-166 8-14-98Z" fill="#56688F"/><circle cx="284" cy="420" r="9" fill="#8191B7" opacity=".7"/><path d="m170 487 236-9 30 21-237 11-29-23Z" fill="#DCE4F5"/><path d="m170 487 236-9 8 6-239 10-5-7Z" fill="#F7F9FF"/><path d="M271 499h55" stroke="#ABB8D2" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="447" cy="309" r="5" fill="#fff"/><circle cx="89" cy="160" r="4" fill="#9DB8FA"/><circle cx="420" cy="263" r="3" fill="#fff"/>
+      </svg>
+    </div>
 
-        <div class="welcome-card">
+    <section class="form-card" aria-labelledby="formTitle">
+      <div class="form-emblem" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m3 10 13-6 13 6-13 6-13-6Z" fill="currentColor"/><path d="m7.5 13 8.5 4 8.5-4v8L16 26l-8.5-5v-8Z" fill="currentColor"/></svg></div>
+      <p class="card-kicker">YOUR LEARNING SPACE</p>
+      <h2 id="formTitle">Welcome, learner</h2>
+      <p class="card-copy">Choose a subject and continue your learning journey.</p>
+      <form id="startForm" novalidate>
+        <div class="field">
+          <label for="studentName"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="6" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M4 17v-1.2A4.8 4.8 0 0 1 8.8 11h2.4a4.8 4.8 0 0 1 4.8 4.8V17H4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Your name</label>
+          <input id="studentName" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" maxlength="60" required>
+        </div>
+        <div class="field" id="subjects">
+          <label for="subject"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 4.5c2.6-.7 4.9-.2 7 1.3v10.8c-2.1-1.5-4.4-2-7-1.3V4.5Zm14 0c-2.6-.7-4.9-.2-7 1.3v10.8c2.1-1.5 4.4-2 7-1.3V4.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Choose a subject</label>
+          <select id="subject" name="subject" required><option value="" selected disabled>Select a topic</option><option value="DSA">Data Structures &amp; Algorithms</option><option value="ADB">Advanced Database Systems</option><option value="COA">Computer Organization &amp; Architecture</option></select>
+        </div>
+        <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+        <button class="button button-primary button-wide" type="submit">Start learning <span aria-hidden="true">→</span></button>
+      </form>
+      <div class="form-rule"><span></span><p>READY WHEN YOU ARE</p><span></span></div>
+      <p class="privacy-note"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5 9.8 6.2l4.7 1.8-4.7 1.8L8 14.5l-1.8-4.7L1.5 8l4.7-1.8L8 1.5Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg> Your progress is saved on this device.</p>
+    </section>
+  </main>
 
-            <h1>Welcome to Online Quiz System</h1>
-
-            <p>
-                Test your knowledge, improve your skills,
-                and see how well you perform.
-            </p>
-
-            <!-- Student Name -->
-            <div class="form-group">
-
-                <label for="studentName">
-                    Enter Your Name
-                </label>
-
-                <input
-                    type="text"
-                    id="studentName"
-                    placeholder="Enter your name"
-                >
-
-                <small id="nameError"></small>
-
-            </div>
-
-
-            <!-- Quiz Subject -->
-<div class="form-group">
-
-    <label for="subject">
-        Select Quiz Subject
-    </label>
-
-    <select id="subject">
-
-        <option value="">
-            -- Select Subject --
-        </option>
-
-        <option value="DSA">
-            DSA
-        </option>
-
-        <option value="ADB">
-            ADB
-        </option>
-
-        <option value="COA">
-            COA
-        </option>
-
-        
-
-    </select>
-
-</div>
-
-<!-- Start Button -->
-<button
-    id="startButton"
-    class="start-btn"
->
-    Start Quiz
-</button>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <p>
-            © 2026 Online Quiz System
-        </p>
-
-    </footer>
-
-
-    <script src="script.js"></script>
-
+  <footer class="site-footer landing-footer"><a class="footer-brand" href="index.html"><span class="footer-mark" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M1 6.5 10 2l9 4.5-9 4.4L1 6.5Zm3 2.4 6 3 6-3v5.4l-6 3-6-3V8.9Z"/></svg></span>Quiz<span>Studio</span></a><span class="footer-tagline">Smarter learning. Brighter future.</span><span class="footer-note">Practice a little. Progress a lot.</span></footer>
 </body>
 </html>

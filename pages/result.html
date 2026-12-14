@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Your results — Quiz Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/app.js" defer></script>
+</head>
+<body data-page="result">
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Quiz Studio home"><span class="brand-mark">Q</span><span>quiz<span class="brand-light">studio</span></span></a>
+    <span class="header-note">SESSION COMPLETE</span>
+  </header>
+  <main class="session-layout">
+    <section class="result-card" aria-labelledby="resultHeading">
+      <div class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> NICE WORK, <span id="resultStudent">LEARNER</span></p>
+      <h1 class="result-title" id="resultHeading">You showed up.<br><span>That’s progress.</span></h1>
+      <p class="result-subject" id="resultSubject"></p>
+      <div class="score-panel">
+        <div><span class="score-caption">YOUR SCORE</span><strong id="resultScore">0 / 0</strong></div>
+        <div class="score-divider"></div>
+        <div><span class="score-caption">PERCENTAGE</span><strong id="resultPercentage">0%</strong></div>
+      </div>
+      <p class="result-message" id="resultMessage" aria-live="polite"></p>
+      <div class="result-actions">
+        <button class="button button-primary" id="tryAgainButton" type="button">Try again <span aria-hidden="true">↻</span></button>
+        <a class="button button-secondary" href="../index.html">Choose another subject</a>
+      </div>
+      <section class="review-panel" aria-labelledby="reviewHeading">
+        <div class="review-heading">
+          <div><p class="card-kicker">LEARNING REVIEW</p><h2 id="reviewHeading">Your answers</h2></div>
+          <p>See what you got right and review the correct answers.</p>
+        </div>
+        <div class="answer-review-list" id="answerReview" aria-live="polite">
+          <p class="review-loading">Preparing your answer review…</p>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer"><span>QUIZ STUDIO</span><span>Keep building your knowledge.</span></footer>
+</body>
+</html>

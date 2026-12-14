@@ -1,4 +1,4 @@
-const coaQuestions = [
+﻿const coaQuestions = [
 
     {
         question: "What does CPU stand for?",
@@ -111,3 +111,5 @@ const coaQuestions = [
     }
 
 ];
+window.quizData = window.quizData || {};
+window.quizData.COA = coaQuestions;
